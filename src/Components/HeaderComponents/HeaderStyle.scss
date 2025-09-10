@@ -1,0 +1,28 @@
+$white: white;
+$black: black;
+$box-shadow: rgba(0,0,0,0.2);
+
+.app-header {
+  position: sticky;
+  top: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background: $white;
+  color: $black;
+  box-shadow: 0 2px 6px $box-shadow;
+
+  .app-title {
+    font-size: 20px;
+    font-weight: bold;
+  }
+
+  .theme-toggle {
+    background: none;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+    color: inherit;
+  }
+}

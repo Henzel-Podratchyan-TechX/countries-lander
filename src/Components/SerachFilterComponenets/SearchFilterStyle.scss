@@ -1,0 +1,61 @@
+$white: white;
+$black: black;
+$background: #2b3945;
+$border: #ddd;
+$box-shadow: rgba(0,0,0,0.2);
+
+.search-filter-bar {
+  max-width: 1280px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 20px auto;
+
+  input {
+    width: 300px;
+    padding: 10px 15px;
+    border: 1px solid $border;
+    border-radius: 6px;
+    font-size: 14px;
+    background: $white;
+    color: $black;
+  }
+
+  select {
+    padding: 10px 15px;
+    border: 1px solid $border;
+    border-radius: 6px;
+    font-size: 14px;
+    cursor: pointer;
+    background: $white;
+    color: $black;
+  }
+}
+
+body.dark .search-filter-bar {
+  max-width: 1280px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 20px auto;
+
+  input {
+    width: 300px;
+    padding: 10px 15px;
+    border: 1px solid $border;
+    border-radius: 6px;
+    font-size: 14px;
+    background: $background;
+    color: $white;
+  }
+
+  select {
+    padding: 10px 15px;
+    border: 1px solid $border;
+    border-radius: 6px;
+    font-size: 14px;
+    cursor: pointer;
+    background: $background;
+    color: $white;
+  }
+}

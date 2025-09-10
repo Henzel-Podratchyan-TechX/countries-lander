@@ -1,0 +1,36 @@
+#root {
+    margin: 0 auto;
+    align-items: center;
+
+    --black: black;
+    --white: white;
+    --background-dark: #202c37;
+    --background-light: #2b3945;
+}
+
+body {
+    background: white;
+    color: black;
+    margin: 0;
+    align-items: center;
+    height: auto;
+}
+
+body.dark {
+    background: var(--background-dark);
+    color: var(--white);
+    margin: auto;
+    align-items: center;
+    height: auto;
+}
+
+body.dark .app-header {
+    background: var(--background-light);
+    color: var(--white);
+    box-shadow: none;
+}
+
+body.dark .country-card {
+    background: var(--background-light);
+    color: var(--white);
+}

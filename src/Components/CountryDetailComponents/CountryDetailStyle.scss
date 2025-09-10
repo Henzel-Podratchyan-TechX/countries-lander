@@ -1,0 +1,122 @@
+$white: white;
+$black: black;
+$background: #2b3945;
+$border: #ddd;
+$box-shadow: rgba(0,0,0,0.2);
+
+
+.country-detail {
+  padding: 20px;
+
+  .back-btn {
+    padding: 8px 16px;
+    border: none;
+    background: $white;
+    box-shadow: 0 0 6px $box-shadow;
+    cursor: pointer;
+    margin-bottom: 20px;
+    color: $black;
+  }
+
+  .detail-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    color: $black;
+
+    img {
+      max-width: 100%;
+    }
+
+    .detail-info {
+      flex: 1;
+
+      h2 {
+        margin-bottom: 20px;
+      }
+
+      .columns {
+        display: flex;
+        gap: 60px;
+        flex-wrap: wrap;
+      }
+
+      .borders {
+        margin-top: 20px;
+
+        .border-list {
+          display: flex;
+          flex-wrap: wrap;
+          gap: 10px;
+          margin-top: 10px;
+
+          .border-btn {
+            padding: 5px 12px;
+            background: $white;
+            border: 1px solid $border;
+            box-shadow: 0 0 4px $box-shadow;
+            text-decoration: none;
+            color: $black;
+          }
+        }
+      }
+    }
+  }
+}
+
+body.dark .country-detail {
+  padding: 20px;
+
+  .back-btn {
+    padding: 8px 16px;
+    border: none;
+    background: $background;
+    box-shadow: 0 0 6px $box-shadow;
+    cursor: pointer;
+    margin-bottom: 20px;
+    color: $white;
+  }
+
+  .detail-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    color: $white;
+
+    img {
+      max-width: 100%;
+    }
+
+    .detail-info {
+      flex: 1;
+
+      h2 {
+        margin-bottom: 20px;
+      }
+
+      .columns {
+        display: flex;
+        gap: 60px;
+        flex-wrap: wrap;
+      }
+
+      .borders {
+        margin-top: 20px;
+
+        .border-list {
+          display: flex;
+          flex-wrap: wrap;
+          gap: 10px;
+          margin-top: 10px;
+
+          .border-btn {
+            padding: 5px 12px;
+            background: $background;
+            text-decoration: none;
+            color: $white;
+          }
+        }
+      }
+    }
+  }
+}
